@@ -1,0 +1,15 @@
+SYNTHETIC DIRECTORY SOURCES
+
+Page 1, https://directory.example.invalid/page-1
+DIR-01  Juniper Repair Lab       Repair
+DIR-02  Paper Kite Studio        Design
+DIR-03  North Loop Workshop      Repair / Training
+DIR-04  Cedar Path Training      Training
+
+Page 2, https://directory.example.invalid/page-2
+DIR-04  Cedar Path Training      Training
+DIR-05  Maple Bench Works         Repair
+DIR-06  Harbor Draft Studio      Design
+
+Page 3, https://directory.example.invalid/page-3
+Simulated timeout. These addresses are illustrative.

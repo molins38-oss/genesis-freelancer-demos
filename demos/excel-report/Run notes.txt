@@ -1,0 +1,7 @@
+EXCEL REPORT AUTOMATION SAMPLE
+
+The local demo ingested one CSV and one Excel file. Nine input rows produced seven master orders.
+It removed one duplicate after normalising dates, excluded one invalid date, kept the zero amount, and mapped the blank category to Unassigned. The source row and reason are listed in Import log.
+The consolidated workbook includes a filterable master, a formula-driven summary and a chart. The seven orders reconcile to USD 750.00.
+
+The production workflow would run tests on push and generate the report on a schedule or on manual dispatch, then attach the report to the run for download. This sample was run locally.

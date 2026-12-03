@@ -1,0 +1,7 @@
+CONTACT TRANSCRIPTION SAMPLE
+
+Five mock forms are accounted for. Four unique contacts appear in Excel.
+F-05 duplicates F-01 exactly. Both form IDs appear on the retained row.
+The email in F-03 is unreadable. Its email cell is blank and the reason appears in QA Note.
+Postal codes and phone numbers are stored as text for filtering and mail merge.
+All contact values are fictional.

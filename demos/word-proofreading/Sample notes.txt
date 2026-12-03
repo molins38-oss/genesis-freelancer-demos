@@ -1,0 +1,14 @@
+WORD PROOFREADING SAMPLE
+
+01_original_with_errors.docx contains five intentional spelling and grammar errors.
+02_corrected.docx retains the original margins, heading, bold text, header, footer and table.
+03_corrected.pdf is rendered from the corrected DOCX by the sample renderer. The production export would use the selected Word-compatible engine for layout matching.
+
+The demo applies a fixed set of corrections to illustrate formatting preservation. A general proofreading engine would be tested on your sample letters.
+
+Corrections made
+recieved -> received
+dates has -> dates have
+vendor have -> vendor has
+seperate -> separate
+shipment arrive. -> shipment arrives.

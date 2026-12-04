@@ -1,0 +1,39 @@
+name: Excel report demo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the demo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.13"
+      - name: Install the workbook library
+        run: python -m pip install -r requirements.txt
+      - name: Test normalization and workbook output
+        run: python -m unittest -v
+      - name: Generate synthetic report
+        run: |
+          python report.py fixtures/orders_a.csv fixtures/orders_b.xlsx --output output/report.xlsx | tee output-summary.txt
+          echo "## Synthetic Excel report" >> "$GITHUB_STEP_SUMMARY"
+          cat output-summary.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the report
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: synthetic-excel-report
+          path: output/report.xlsx
+          if-no-files-found: error
+          retention-days: 1
